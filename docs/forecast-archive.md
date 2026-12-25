@@ -8,6 +8,7 @@ Each row links to the forecast as issued. When C&SD publishes the observation, t
 
 | 目标月 / Target | 出具日 / Issued | 点预测 / Forecast | 80% interval | 核验 / Verification | 发布记录 / Record |
 |---|---|---:|---:|---|---|
+| 2027-01 | 2026-12-25 | 7,904 | 7,279–8,529 | 待实测 / Pending | [原始报告 / As issued](https://github.com/atabey404/HK-CommercialElectricityForecast/blob/1f89732531a6a3afa7f00df214aa5d35fa28e815/docs/2027-01-forecast.md) |
 | 2026-12 | 2026-11-28 | 7,772 | 7,071–8,473 | 待实测 / Pending | [原始报告 / As issued](https://github.com/atabey404/hong-kong-electricity-heat-risk/blob/68428a92c58db0c884e5c9370754e7fdb76dabc3/docs/2026-12-forecast.md) |
 
 ### 2026-12 · 天气情景 / Weather scenarios
